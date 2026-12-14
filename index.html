@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce el ODS 15, las amenazas que enfrentan los bosques y las acciones que podemos realizar para proteger la biodiversidad.">
+  <title>El silencio del bosque | ODS 15</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <!-- Encabezado y navegación principal -->
+  <header class="header" id="inicio">
+    <div class="nav-container">
+      <a class="brand" href="#inicio" aria-label="El silencio del bosque, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">🌲</span>
+        <span>El silencio<br>del bosque</span>
+      </a>
+
+      <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Abrir menú">
+      <label class="menu-button" for="menu-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#ods15">ODS 15</a>
+        <a href="#amenazas">Amenazas</a>
+        <a href="#biodiversidad">Biodiversidad</a>
+        <a href="#acciones">¿Qué podemos hacer?</a>
+        <a class="nav-cta" href="#acciones">Participa <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Portada: imagen de bosque, título y llamada a la acción -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">ODS 15 · VIDA DE ECOSISTEMAS TERRESTRES</p>
+        <h1 id="hero-title">El silencio<br>del bosque</h1>
+        <p class="hero-copy">Los bosques están perdiendo su voz. Conoce qué ocurre y cómo puedes ayudar a protegerlos.</p>
+        <a class="button button-light" href="#ods15">Conoce el ODS 15 <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="ods-stamp" aria-label="Objetivo de Desarrollo Sostenible 15">
+        <strong>15</strong>
+        <span>Vida de<br>ecosistemas<br>terrestres</span>
+        <span class="ods-symbol" aria-hidden="true">🌳</span>
+      </div>
+    </section>
+
+    <!-- Introducción al objetivo de desarrollo sostenible -->
+    <section class="intro section-wrap" id="ods15">
+      <div class="section-heading">
+        <p class="eyebrow">UN OBJETIVO QUE NOS INVOLUCRA</p>
+        <h2>Proteger la vida que habita en la tierra</h2>
+        <p>El ODS 15 busca proteger, restaurar y promover el uso sostenible de los ecosistemas terrestres, gestionar los bosques y frenar la pérdida de biodiversidad.</p>
+      </div>
+      <div class="fact-row">
+        <article class="fact">
+          <span class="fact-icon" aria-hidden="true">🌱</span>
+          <h3>Conservar</h3>
+          <p>Cuidar los ecosistemas y las especies que dependen de ellos.</p>
+        </article>
+        <article class="fact">
+          <span class="fact-icon" aria-hidden="true">🌳</span>
+          <h3>Restaurar</h3>
+          <p>Recuperar los bosques y los espacios naturales dañados.</p>
+        </article>
+        <article class="fact">
+          <span class="fact-icon" aria-hidden="true">🦋</span>
+          <h3>Proteger</h3>
+          <p>Evitar la desaparición de especies y mantener el equilibrio natural.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tarjetas informativas sobre las principales amenazas -->
+    <section class="threats section-wrap" id="amenazas">
+      <div class="section-title">
+        <span></span>
+        <h2>¿Por qué debemos cuidar los bosques?</h2>
+        <span></span>
+      </div>
+      <div class="cards">
+        <article class="info-card">
+          <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=85" alt="Árboles de un bosque vistos desde abajo">
+          <div class="card-body">
+            <p class="card-tag">Una amenaza creciente</p>
+            <h3>Deforestación</h3>
+            <p>Es la pérdida de superficies forestales, causada principalmente por actividades humanas como la expansión agrícola, la tala y el cambio de uso del suelo.</p>
+            <a href="#acciones" class="text-link">Leer más <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=900&q=85" alt="Ciervo en un entorno natural">
+          <div class="card-body">
+            <p class="card-tag">Hogares en riesgo</p>
+            <h3>Pérdida de hábitats</h3>
+            <p>Cuando un bosque se destruye o fragmenta, muchas especies pierden alimento, refugio y lugares para reproducirse.</p>
+            <a href="#biodiversidad" class="text-link">Leer más <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="info-card" id="biodiversidad">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=900&q=85" alt="Mariposa sobre una flor en la naturaleza">
+          <div class="card-body">
+            <p class="card-tag">La riqueza de la vida</p>
+            <h3>Biodiversidad</h3>
+            <p>Es la variedad de seres vivos y ecosistemas. Protegerla ayuda a mantener procesos naturales esenciales para la vida.</p>
+            <a href="#acciones" class="text-link">Leer más <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Franja de acciones sencillas para jóvenes -->
+    <section class="action-banner" id="acciones">
+      <div class="leaf-art" aria-hidden="true">❧</div>
+      <div class="action-copy">
+        <p class="eyebrow">CADA ACCIÓN CUENTA</p>
+        <h2>Pequeñas acciones pueden generar grandes cambios</h2>
+        <p>Cuida los bosques, reduce el consumo de papel, planta especies nativas y apoya iniciativas de conservación.</p>
+        <a class="button button-dark" href="#ideas">Descubre cómo ayudar <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="action-icons" aria-hidden="true"><span>♧</span><span>♻</span><span>◎</span></div>
+    </section>
+
+    <section class="ideas section-wrap" id="ideas">
+      <div class="section-heading">
+        <p class="eyebrow">EMPIEZA DESDE TU ENTORNO</p>
+        <h2>¿Qué podemos hacer?</h2>
+        <p>No hace falta hacer algo enorme para contribuir. Los hábitos cotidianos también pueden ayudar a cuidar los ecosistemas.</p>
+      </div>
+      <div class="ideas-grid">
+        <div class="idea"><span>01</span><div><h3>Reduce y reutiliza papel</h3><p>Aprovecha ambos lados de las hojas y recicla cuando sea posible.</p></div></div>
+        <div class="idea"><span>02</span><div><h3>Planta especies nativas</h3><p>Elige plantas adecuadas para tu región y cuida su crecimiento.</p></div></div>
+        <div class="idea"><span>03</span><div><h3>Respeta la vida silvestre</h3><p>No compres animales silvestres ni dañes sus espacios naturales.</p></div></div>
+        <div class="idea"><span>04</span><div><h3>Comparte información</h3><p>Habla sobre la conservación y apoya campañas ambientales confiables.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página con fuentes, recursos y contacto -->
+  <footer class="footer">
+    <div class="footer-column">
+      <a class="footer-brand" href="#inicio">🌲 El silencio del bosque</a>
+      <p>Una iniciativa escolar para conocer y proteger la vida de los ecosistemas terrestres.</p>
+    </div>
+    <div class="footer-column">
+      <h2>Fuentes de información</h2>
+      <a href="https://www.un.org/sustainabledevelopment/es/biodiversity/" target="_blank" rel="noopener noreferrer">Naciones Unidas · ODS 15</a>
+      <a href="https://www.fao.org/forestry/es/" target="_blank" rel="noopener noreferrer">FAO · Bosques</a>
+          </div>
+    <div class="footer-column">
+      <h2>Recursos y contacto</h2>
+      <a href="https://www.un.org/sustainabledevelopment/es/" target="_blank" rel="noopener noreferrer">Agenda 2030</a>
+      <a href="mailto:contacto@elsilenciodelbosque.example">Contacto del proyecto</a>
+      <p class="social-note">Conoce, comparte y participa.</p>
+    </div>
+    <div class="footer-bottom">© 2026 El silencio del bosque · Proyecto escolar ODS 15</div>
+  </footer>
+</body>
+</html>
